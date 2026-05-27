@@ -1,0 +1,105 @@
+{
+  "bpm": 121,
+  "masterVolume": 100,
+  "synthWaveform": "sawtooth",
+  "synthDecay": 0.35,
+  "delayFeedback": 0,
+  "channels": [
+    {
+      "id": "kick",
+      "steps": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "pitch": 1.6,
+      "decay": 0.5,
+      "volume": 0
+    },
+    {
+      "id": "snare",
+      "steps": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "pitch": 1,
+      "decay": 1,
+      "volume": 100
+    },
+    {
+      "id": "hat",
+      "steps": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "pitch": 1,
+      "decay": 1,
+      "volume": 60
+    },
+    {
+      "id": "clap",
+      "steps": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "pitch": 1,
+      "decay": 2.5,
+      "volume": 100
+    }
+  ]
+}

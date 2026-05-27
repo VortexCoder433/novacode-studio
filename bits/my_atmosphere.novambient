@@ -1,0 +1,30 @@
+{
+  "masterVolume": 100,
+  "channels": [
+    {
+      "id": "rain",
+      "volume": 2,
+      "muted": false
+    },
+    {
+      "id": "wind",
+      "volume": 14,
+      "muted": false
+    },
+    {
+      "id": "campfire",
+      "volume": 23,
+      "muted": false
+    },
+    {
+      "id": "thunder",
+      "volume": 100,
+      "muted": false
+    },
+    {
+      "id": "cosmos",
+      "volume": 10,
+      "muted": false
+    }
+  ]
+}

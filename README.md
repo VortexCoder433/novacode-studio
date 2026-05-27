@@ -68,7 +68,7 @@ NovaCode Studio — это легковесный, высокопроизвод�
 1. Убедитесь, что у вас установлен Python 3.7+ и Git.
 2. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/MENgerl20/novacode-studio.git
+   git clone https://github.com/NovaCoder/novacode-studio.git
    ```
 3. Установите необходимые библиотеки (потребуются `pywebview` и `bottle` для работы GUI и Live Server):
    ```bash
